@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <script type="module" src="studykasus.js"></script>
+
+<h1 id="judul">Teks Lama</h1>
+
+<script>
+function ubahJudul() {
+  let elemen = document.getElementById("judul");
+  elemen.textContent = "Belajar DOM Selection";
+}
+ubahJudul();
+</script>
+    <p>Paragraf 1</p>
+<p>Paragraf 2</p>
+<p>Paragraf 3</p>
+
+<script>
+let semuaP = document.querySelectorAll("p");
+semuaP.forEach(function(p) {
+  p.style.color = "blue";
+});
+</script>
+
+<img id="banner"src="banner.jpeg">
+
+<script>
+let gambar = document.getElementById("banner");
+gambar.src = "banner.jpeg";
+gambar.style.width = "300px";
+</script>
+
+<div class="card">Card 1</div>
+<div class="card">Card 2</div>
+<div class="card">Card 3</div>
+
+<script>
+let cards = document.querySelectorAll(".card");
+
+cards.forEach((card, index) => {
+  card.textContent = "Ini Card ke-" + (index + 1);
+  card.style.backgroundColor = "lightblue";
+  card.style.border = "2px solid " + (index % 2 === 0 ? "red" : "green");
+});
+</script>
+
+
+
+</body>
+</html>
